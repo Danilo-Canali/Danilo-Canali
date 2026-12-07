@@ -4,7 +4,7 @@ Estudante de Análise e Desenvolvimento de Sistemas (Fatec) em busca de estágio
 
 - 🔧 Experiência com redes FTTH, sistemas internos (ERP) e suporte técnico
 - 💻 Desenvolvo com Python, PHP, C# e SQL
-- 📍 Presidente Prudente - SP
+- 📍 Osvaldo Cruz - SP
 - 📫 daniloctbarbosa5@gmail.com · LinkedIn: https://www.linkedin.com/in/danilocanali
 
 ## Projetos em destaque
